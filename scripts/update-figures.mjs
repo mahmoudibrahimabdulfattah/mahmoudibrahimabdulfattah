@@ -14,7 +14,10 @@ const checkOnly = process.argv.includes("--check");
 let changed = [];
 for (const file of FILES) {
   const before = readFileSync(file, "utf8");
-  const after = before.replace(/\d+\+ years/g, `${years}+ years`);
+  const after = before
+    .replace(/\d+\+ years/g, `${years}+ years`)
+    // The banner shows the number alone, in <text id="years">, with the label beneath it.
+    .replace(/(<text\b[^>]*\bid="years"[^>]*>)\d+\+(<\/text>)/g, `$1${years}+$2`);
   if (after !== before) {
     changed.push(file);
     if (!checkOnly) writeFileSync(file, after);

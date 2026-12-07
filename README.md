@@ -1,17 +1,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero.svg" width="100%" alt="Mahmoud I. Khalil, Senior Mobile Engineer | Android &amp; iOS | Kotlin Multiplatform. 6+ years, Android · iOS · KMP, 10M+ downloads on WeightWatchers, 10+ apps to production.">
+    <img src="assets/hero.svg" width="100%" alt="Mahmoud I. Khalil, Senior Mobile Engineer | Android &amp; iOS | Kotlin Multiplatform. 6+ years in mobile, 10M+ downloads on WeightWatchers, 10+ apps to production, 3 own apps on Google Play.">
   </picture>
 </p>
 
 <p align="center">
-  <a href="mailto:mahmoudibrahimabdulfattah@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-155EEF?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/mahmoudibrahimabdulfattah/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-344054?style=flat-square"></a>
-  <a href="https://mahmoudibrahimabdulfattah.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-344054?style=flat-square&amp;logo=safari&amp;logoColor=white"></a>
-  <a href="https://drive.google.com/file/d/1USHmdcAgjljq444uuJswfn3VPDF88FA0/view?usp=drive_link"><img alt="CV" src="https://img.shields.io/badge/CV-344054?style=flat-square"></a>
-  <a href="#shipped-apps"><img alt="Shipped apps" src="https://img.shields.io/badge/Shipped%20apps-344054?style=flat-square&amp;logo=googleplay&amp;logoColor=white"></a>
-  <a href="#featured"><img alt="Public code" src="https://img.shields.io/badge/Public%20code-344054?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+  <a href="mailto:mahmoudibrahimabdulfattah@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a> <a href="https://www.linkedin.com/in/mahmoudibrahimabdulfattah/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+&amp;logoColor=white"></a> <a href="https://mahmoudibrahimabdulfattah.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-155EEF?style=flat-square&amp;logo=safari&amp;logoColor=white"></a> <a href="https://drive.google.com/file/d/1USHmdcAgjljq444uuJswfn3VPDF88FA0/view?usp=drive_link"><img alt="CV" src="https://img.shields.io/badge/CV-344054?style=flat-square&amp;logo=readdotcv&amp;logoColor=white"></a> <a href="#shipped-apps"><img alt="Shipped apps" src="https://img.shields.io/badge/Shipped%20apps-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white"></a> <a href="#featured"><img alt="Public code" src="https://img.shields.io/badge/Public%20code-181717?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
 I'm a mobile engineer who ships native Android apps in Kotlin and native iOS apps in Swift. I've spent 6+ years building mobile apps, including field tools for Telecom Egypt. I also publish my own Kotlin Multiplatform apps on Google Play.
@@ -21,47 +16,58 @@ I'm a mobile engineer who ships native Android apps in Kotlin and native iOS app
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-    <img src="assets/career.svg" width="100%" alt="Started in Android in 2020. The part-time iSpace Technology role ran alongside Telecom Egypt from June 2024 to August 2025. All five roles and dates follow.">
+    <img src="assets/career.svg" width="100%" alt="Telecom Egypt appears in two stints separated by WeightWatchers. The part-time iSpace Technology role overlaps the first stint. All five roles and dates follow.">
   </picture>
 </p>
 
 <details open>
-<summary><strong>Telecom Egypt</strong> · Senior Mobile Engineer (Android &amp; iOS) | 05/2026 - Present<br><em>I use Clean Architecture in both codebases.</em></summary>
+<summary><strong>Telecom Egypt · Senior Mobile Engineer (Android &amp; iOS)</strong> | 05/2026 - Present</summary>
 
-- I own features through release on both platforms, using Jetpack Compose on Android and SwiftUI on iOS.
+- Ship features on both platforms, using Kotlin and Jetpack Compose on Android, Swift and SwiftUI on iOS.
+- Keep architecture consistent across both codebases with Clean Architecture and MVVM/MVI.
+- Coordinate with product, backend, and QA to align features and releases across Android and iOS.
 
 </details>
 
 <details>
-<summary><strong>WeightWatchers</strong> · Senior Android Engineer | 08/2025-05/2026<br><em>My work there included unit and UI tests that helped bring down the crash rate.</em></summary>
+<summary><strong>WeightWatchers · Senior Android Engineer</strong> | 08/2025-05/2026</summary>
 
-- I worked on food and activity tracking in the [WeightWatchers Android app](https://play.google.com/store/apps/details?id=com.weightwatchers.mobile), which has 10M+ downloads.
+- Built and maintained the official [WeightWatchers app](https://play.google.com/store/apps/details?id=com.weightwatchers.mobile), a consumer product with 10M+ downloads used by millions worldwide.
+- Shipped new features and UI flows in Kotlin and Jetpack Compose for the food and activity tracking experience.
+- Collaborated with product, design, and backend teams on scalable food and activity tracking.
+- Worked within Clean Architecture and MVI/MVVM, adding unit and UI tests that brought the crash rate down.
 
 <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-344054?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Compose" src="https://img.shields.io/badge/Compose-344054?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white"> <img alt="Multi-module" src="https://img.shields.io/badge/Multi--module-344054?style=flat-square">
 
 </details>
 
 <details>
-<summary><strong>iSpace Technology</strong> · Senior Android Engineer (part-time) | 06/2024-08/2025<br><em>Across my Android work at iSpace, using Kotlin Flow and splitting the code into modules cut repeat bugs by 25%.</em></summary>
+<summary><strong>iSpace Technology · Senior Android Engineer (part-time)</strong> | 06/2024-08/2025</summary>
 
-- I designed the architecture for [SGS Super App](https://play.google.com/store/apps/details?id=com.ispace.sgs.app) and integrated the Labiba SDK for employee self-service at Saudi Ground Services.
+- Architected the [SGS Super App](https://play.google.com/store/apps/details?id=com.ispace.sgs.app) and integrated conversational features through the Labiba SDK.
+- Led performance optimizations and third-party SDK integrations across multiple Android apps.
+- Applied multi-module Clean Architecture with Kotlin Flow, reducing bug recurrence by 25%.
 
 <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-344054?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Compose" src="https://img.shields.io/badge/Compose-344054?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white"> <img alt="Labiba SDK" src="https://img.shields.io/badge/Labiba%20SDK-344054?style=flat-square">
 
 </details>
 
 <details>
-<summary><strong>Telecom Egypt</strong> · Senior Android Engineer | 01/2023 - 08/2025<br><em>I led development of 5+ Android apps for 2,000+ employees.</em></summary>
+<summary><strong>Telecom Egypt · Senior Android Engineer</strong> | 01/2023 - 08/2025</summary>
 
-- Staff used [WE Attend](https://play.google.com/store/apps/details?id=com.we.weAttend) to track attendance and [WE HR](https://play.google.com/store/apps/details?id=com.we.teamcare) to check payslips and submit requests.
-- Splitting the code into modules made feature delivery 30% faster. We kept sprint completion at 95%+ and cut manual testing effort by 25% as test coverage grew.
+- Led development of 5+ internal Android apps serving 2,000+ employees across field operations and HR, including [WE Attend](https://play.google.com/store/apps/details?id=com.we.weAttend) and [WE HR](https://play.google.com/store/apps/details?id=com.we.teamcare).
+- Collaborated with cross-functional teams across product, backend, and QA, maintaining 95%+ sprint completion.
+- Architected scalable multi-module Clean Architecture, enabling 30% faster feature delivery.
+- Increased test coverage and reduced manual testing effort by 25%.
 
 </details>
 
 <details>
-<summary><strong>Spirit for Consultancy Services</strong> · Android Engineer | 12/2021-01/2023<br><em>I shipped 3+ Android apps, including Smart Sales.</em></summary>
+<summary><strong>Spirit for Consultancy Services · Android Engineer</strong> | 12/2021-01/2023</summary>
 
-- I connected mobile apps to SAP through C# WCF services.
+- Shipped 3+ Android apps from concept to production.
+- Owned the Smart Sales app end to end, resolving critical bugs and improving user satisfaction.
+- Integrated apps with SAP systems through C# WCF for real-time cross-platform data sync.
 
 </details>
 
@@ -78,14 +84,30 @@ Field technicians at Telecom Egypt used Data Cleansing to scan and document netw
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=kotlin,swift,androidstudio,gradle,githubactions,git" alt="Kotlin, Swift, Android Studio, Gradle, GitHub Actions and Git">
+<img src="https://skillicons.dev/icons?i=kotlin,swift,java,androidstudio,gradle,firebase,githubactions,git,figma" alt="Kotlin, Swift, Java, Android Studio, Gradle, Firebase, GitHub Actions, Git and Figma">
 
-| | |
-|:--|:--|
-| **Platforms**<br><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-344054?style=flat-square"> <img alt="Swift" src="https://img.shields.io/badge/Swift-344054?style=flat-square"> | Kotlin and Jetpack Compose for Android, Swift and SwiftUI for iOS, Compose Multiplatform for shared UI |
-| **Architecture**<br><img alt="Hilt" src="https://img.shields.io/badge/Hilt-344054?style=flat-square"> <img alt="Koin" src="https://img.shields.io/badge/Koin-344054?style=flat-square"> | Multi-module builds, MVVM and MVI, dependency injection with Hilt and Koin |
-| **Storage & networking**<br><img alt="Room" src="https://img.shields.io/badge/Room-344054?style=flat-square"> <img alt="Ktor" src="https://img.shields.io/badge/Ktor-344054?style=flat-square"> | Offline-first storage with Room, REST APIs with Ktor and Retrofit |
-| **Testing & delivery**<br><img alt="JUnit" src="https://img.shields.io/badge/JUnit-344054?style=flat-square"> <img alt="Espresso" src="https://img.shields.io/badge/Espresso-344054?style=flat-square"> | Unit and UI testing with JUnit and Espresso, CI/CD with GitHub Actions |
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white"> <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white"></td>
+  </tr>
+  <tr>
+    <td><strong>UI</strong></td>
+    <td><img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white"> <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&amp;logo=swift&amp;logoColor=white"> <img alt="Compose Multiplatform" src="https://img.shields.io/badge/Compose%20Multiplatform-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white"></td>
+  </tr>
+  <tr>
+    <td><strong>Architecture</strong></td>
+    <td><img alt="Clean Architecture" src="https://img.shields.io/badge/Clean%20Architecture-344054?style=flat-square"> <img alt="MVVM / MVI" src="https://img.shields.io/static/v1?label=&amp;message=MVVM%20%2F%20MVI&amp;color=344054&amp;style=flat-square"> <img alt="Multi-module" src="https://img.shields.io/badge/Multi--module-344054?style=flat-square"> <img alt="Hilt / Dagger" src="https://img.shields.io/static/v1?label=&amp;message=Hilt%20%2F%20Dagger&amp;color=344054&amp;style=flat-square"> <img alt="Koin" src="https://img.shields.io/badge/Koin-344054?style=flat-square"></td>
+  </tr>
+  <tr>
+    <td><strong>Data and networking</strong></td>
+    <td><img alt="Coroutines and Flow" src="https://img.shields.io/badge/Coroutines%20and%20Flow-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Room" src="https://img.shields.io/badge/Room-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black"> <img alt="Retrofit" src="https://img.shields.io/badge/Retrofit-48B983?style=flat-square&amp;logo=square&amp;logoColor=black"> <img alt="Ktor" src="https://img.shields.io/badge/Ktor-087CFA?style=flat-square&amp;logo=ktor&amp;logoColor=white"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&amp;logo=firebase&amp;logoColor=white"></td>
+  </tr>
+  <tr>
+    <td><strong>Testing and delivery</strong></td>
+    <td><img alt="JUnit" src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&amp;logo=junit5&amp;logoColor=white"> <img alt="Espresso" src="https://img.shields.io/badge/Espresso-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white"> <img alt="Crashlytics" src="https://img.shields.io/badge/Crashlytics-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=black"></td>
+  </tr>
+</table>
 
 ## Featured
 

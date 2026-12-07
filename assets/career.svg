@@ -1,58 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 358" role="img" aria-labelledby="title desc" font-family="Manrope, system-ui, -apple-system, Segoe UI, sans-serif">
-  <title id="title">Mobile engineering career, 2020 to 2026</title>
-  <desc id="desc">Started in Android in 2020. Spirit for Consultancy Services, December 2021 to January 2023. Telecom Egypt, January 2023 to August 2025, with a concurrent part-time role at iSpace Technology from June 2024 to August 2025. WeightWatchers, August 2025 to May 2026. Telecom Egypt, May 2026 to present.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc" font-family="Manrope, system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="title">Mobile engineering career by month</title>
+  <desc id="desc">Spirit for Consultancy Services, December 2021 to January 2023. Telecom Egypt, January 2023 to August 2025, overlapping part-time work at iSpace Technology from June 2024 to August 2025. WeightWatchers, August 2025 to May 2026. Telecom Egypt, May 2026 to present, shown through December 2026.</desc>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="12" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <path d="M42 18V246M228 18V246M414 18V246M600 18V246M786 18V246M972 18V246M1158 18V246M42 246H1158" fill="none" stroke="#DFE3EA"/>
 
-  <rect x="0.5" y="0.5" width="539" height="357" rx="10" fill="#FFFFFF" stroke="#DFE3EA"/>
-  <path d="M1 202H539V253H1Z" fill="#F5F8FF"/>
-  <g fill="#344054" font-size="14" font-weight="700" text-anchor="middle">
-    <text x="284" y="26">2020</text>
-    <text x="352" y="26">2022</text>
-    <text x="420" y="26">2024</text>
-    <text x="488" y="26">2026</text>
+  <!-- January 2021 starts at x=42. Each month occupies 15.5 units. -->
+  <g fill="#155EEF">
+    <rect x="414" y="30" width="480.5" height="30" rx="15"/>
+    <rect x="1034" y="30" width="124" height="30" rx="15"/>
   </g>
-  <path d="M16 40H524M284 40V342M352 40V342M420 40V342M488 40V342" stroke="#DFE3EA"/>
+  <rect x="894.5" y="84" width="139.5" height="30" rx="15" fill="#17B26A" stroke="#087A49" stroke-width="1.5"/>
+  <rect x="677.5" y="138" width="217" height="30" rx="15" fill="#F97316" stroke="#B94A09" stroke-width="1.5"/>
+  <rect x="212.5" y="192" width="201.5" height="30" rx="15" fill="#7F56D9"/>
 
-  <!-- Each year occupies 34 units. The secondary track branches in June 2024. -->
-  <g fill="none" stroke="#155EEF" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M386 117V169M473.8 169V273M499.3 273V325" stroke-width="1.5"/>
-    <path d="M434.2 169V221H473.8" stroke="#344054" stroke-width="2.5" stroke-dasharray="3 4"/>
-    <path d="M349.2 117H386M386 169H473.8M473.8 273H499.3M499.3 325H520" stroke-width="5"/>
-    <path d="M515 320L520 325L515 330" stroke-width="3"/>
+  <g fill="#101828" font-size="19.5">
+    <text x="36" y="43"><tspan font-weight="700">Telecom Egypt</tspan> · Senior Mobile Engineer</text>
+    <text x="36" y="64" fill="#667085" font-size="17">Android &amp; iOS</text>
+    <text x="470" y="97"><tspan font-weight="700">WeightWatchers</tspan> · Senior Android Engineer</text>
+    <text x="470" y="118" fill="#667085" font-size="17">Food &amp; activity tracking</text>
+    <text x="224" y="151"><tspan font-weight="700">iSpace Technology</tspan> · Senior Android Engineer</text>
+    <text x="224" y="172" fill="#667085" font-size="17">Part-time · SGS Super App</text>
+    <text x="431" y="205"><tspan font-weight="700">Spirit for Consultancy Services</tspan> · Android Engineer</text>
+    <text x="431" y="226" fill="#667085" font-size="17">Smart Sales</text>
   </g>
-  <g fill="#FFFFFF" stroke="#155EEF" stroke-width="2.5">
-    <circle cx="284" cy="65" r="4"/>
-    <circle cx="349.2" cy="117" r="3.5"/>
-    <circle cx="386" cy="169" r="3.5"/>
-    <circle cx="473.8" cy="273" r="3.5"/>
-    <circle cx="499.3" cy="325" r="3.5"/>
-  </g>
-  <g fill="#F5F8FF" stroke="#344054" stroke-width="2">
-    <circle cx="434.2" cy="221" r="3"/>
-    <circle cx="473.8" cy="221" r="3"/>
-  </g>
-
-  <g transform="translate(16 64)">
-    <text fill="#101828" font-size="18" font-weight="700">Started in Android</text>
-    <text y="20" fill="#344054" font-size="15">2020</text>
-  </g>
-  <g transform="translate(16 116)">
-    <text fill="#101828" font-size="16" font-weight="700">Spirit for Consultancy Services</text>
-    <text y="20" fill="#344054" font-size="15">12/2021-01/2023</text>
-  </g>
-  <g transform="translate(16 168)">
-    <text fill="#101828" font-size="18" font-weight="700">Telecom Egypt</text>
-    <text y="20" fill="#344054" font-size="15">01/2023 - 08/2025</text>
-  </g>
-  <g transform="translate(16 220)">
-    <text fill="#101828" font-size="18" font-weight="700">iSpace Technology</text>
-    <text y="20" fill="#344054" font-size="15">06/2024-08/2025 · part-time</text>
-  </g>
-  <g transform="translate(16 272)">
-    <text fill="#101828" font-size="18" font-weight="700">WeightWatchers</text>
-    <text y="20" fill="#344054" font-size="15">08/2025-05/2026</text>
-  </g>
-  <g transform="translate(16 324)">
-    <text fill="#101828" font-size="18" font-weight="700">Telecom Egypt</text>
-    <text y="20" fill="#344054" font-size="15">05/2026 - Present</text>
+  <g fill="#667085" font-size="18" font-weight="600" text-anchor="middle">
+    <text x="42" y="276">2021</text>
+    <text x="228" y="276">2022</text>
+    <text x="414" y="276">2023</text>
+    <text x="600" y="276">2024</text>
+    <text x="786" y="276">2025</text>
+    <text x="972" y="276">2026</text>
+    <text x="1158" y="276">2027</text>
   </g>
 </svg>
