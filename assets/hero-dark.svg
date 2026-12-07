@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 276" role="img" aria-labelledby="title desc" font-family="Manrope, system-ui, -apple-system, Segoe UI, sans-serif">
+  <title id="title">Mahmoud I. Khalil</title>
+  <desc id="desc">Senior Mobile Engineer | Android &amp; iOS | Kotlin Multiplatform. 6+ years. Android · iOS · KMP. 10M+ downloads on WeightWatchers. 10+ apps to production.</desc>
+
+  <rect x="0.5" y="0.5" width="519" height="275" rx="10" fill="#0C111D" stroke="#344054"/>
+  <path d="M1 145H519V266Q519 275 510 275H10Q1 275 1 266Z" fill="#101F38"/>
+  <path d="M1 145H519M277 161V260" stroke="#344054"/>
+
+  <!-- Two handset silhouettes meet along the same edge. -->
+  <g transform="translate(428 24)" fill="none" stroke-linejoin="round">
+    <rect x="22" y="13" width="43" height="72" rx="8" fill="#101F38" stroke="#84ADFF" stroke-width="2"/>
+    <rect x="0" y="0" width="43" height="72" rx="8" fill="#0C111D" stroke="#84ADFF" stroke-width="3"/>
+    <path d="M15 7H28M16 65H27M38 78H49" stroke="#84ADFF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <text x="22" y="60" fill="#F9FAFB" font-size="43" font-weight="700" letter-spacing="-1.075">Mahmoud I. Khalil</text>
+  <text fill="#D0D5DD" font-size="21" font-weight="600">
+    <tspan x="24" y="98">Senior Mobile Engineer</tspan>
+    <tspan x="24" y="125" fill="#84ADFF" font-size="19">Android &amp; iOS &#183; Kotlin Multiplatform</tspan>
+  </text>
+
+  <g fill="#F9FAFB" font-weight="700" font-size="22">
+    <text x="24" y="183">6+ years</text>
+    <text x="294" y="183" font-size="20">Android · iOS · KMP</text>
+    <text x="24" y="229">10M+ downloads</text>
+    <text x="294" y="229">10+ apps</text>
+  </g>
+  <g fill="#D0D5DD" font-size="18">
+    <text x="24" y="254">on WeightWatchers</text>
+    <text x="294" y="254">to production</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+name: Refresh profile figures
+
+# The years-of-experience figure on the banner would otherwise go stale every
+# January. Monthly rather than yearly so a single failed run cannot leave the
+# wrong number up for twelve months. Commits only when the number changes.
+on:
+  schedule:
+    - cron: "5 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - run: node scripts/update-figures.mjs
+
+      - name: Commit if the figure moved
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Update years of experience on the profile banner"
+          git push
