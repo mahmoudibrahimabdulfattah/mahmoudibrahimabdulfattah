@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:mahmoudibrahimabdulfattah@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a> <a href="https://www.linkedin.com/in/mahmoudibrahimabdulfattah/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+&amp;logoColor=white"></a> <a href="https://mahmoudibrahimabdulfattah.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-155EEF?style=flat-square&amp;logo=safari&amp;logoColor=white"></a> <a href="https://drive.google.com/file/d/1g8x3L1k8qIyDf0mvE_T95kmL15_VCRdp/view"><img alt="CV" src="https://img.shields.io/badge/CV-344054?style=flat-square&amp;logo=readdotcv&amp;logoColor=white"></a> <a href="#shipped-apps"><img alt="Shipped apps" src="https://img.shields.io/badge/Shipped%20apps-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white"></a> <a href="#featured"><img alt="Public code" src="https://img.shields.io/badge/Public%20code-344054?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+  <a href="mailto:mahmoudibrahimabdulfattah@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a> <a href="https://www.linkedin.com/in/mahmoudibrahimabdulfattah/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+&amp;logoColor=white"></a> <a href="https://mahmoudibrahimabdulfattah.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-155EEF?style=flat-square&amp;logo=safari&amp;logoColor=white"></a> <a href="https://drive.google.com/file/d/1g8x3L1k8qIyDf0mvE_T95kmL15_VCRdp/view"><img alt="CV" src="https://img.shields.io/badge/CV-344054?style=flat-square&amp;logo=readdotcv&amp;logoColor=white"></a> <a href="#shipped-apps"><img alt="Shipped apps" src="https://img.shields.io/badge/Shipped%20apps-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white"></a> <a href="https://github.com/mahmoudibrahimabdulfattah/Daftar"><img alt="Public code" src="https://img.shields.io/badge/Public%20code-344054?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
 I'm a mobile engineer who ships native Android apps in Kotlin and native iOS apps in Swift. I've spent 6+ years building mobile apps, including field tools for Telecom Egypt. I also publish my own Kotlin Multiplatform apps on Google Play.
@@ -109,57 +109,6 @@ Field technicians at Telecom Egypt used Data Cleansing to scan and document netw
   </tr>
 </table>
 
-## Featured
-
-**[News Shorts](https://github.com/mahmoudibrahimabdulfattah/NewsShortsCMP)**
-
-<a href="https://github.com/mahmoudibrahimabdulfattah/NewsShortsCMP">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=mahmoudibrahimabdulfattah&amp;repo=NewsShortsCMP&amp;hide_border=true&amp;title_color=84ADFF&amp;icon_color=84ADFF&amp;bg_color=141E31&amp;text_color=D0D5DD">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmoudibrahimabdulfattah&amp;repo=NewsShortsCMP&amp;hide_border=true&amp;title_color=155EEF&amp;icon_color=155EEF&amp;bg_color=F5F8FF&amp;text_color=344054" alt="News Shorts repository on GitHub">
-  </picture>
-</a>
-
-The feed opens with cached articles and refreshes in the background. I share the ViewModels across Android, iOS, desktop and web. I cut the measured splash time from roughly 1.2s to 450ms.
-
-<img alt="KMP" src="https://img.shields.io/badge/KMP-7F52FF?style=flat-square"> <img alt="Offline-first" src="https://img.shields.io/badge/Offline--first-17B26A?style=flat-square"> <img alt="Localization" src="https://img.shields.io/badge/Localization-155EEF?style=flat-square">
-
-<details>
-<summary>Inside the 17 Gradle modules</summary>
-
-The client and the Ktor server live in the same repository. Gradle convention plugins share build settings across modules, and CI runs on GitHub Actions.
-
-```
-:composeApp                         # app shell: Android, iOS, Desktop, Web (JS + WASM)
-
-:feature:auth    :feature:feed      # 6 feature modules
-:feature:inbox   :feature:saved
-:feature:search  :feature:settings
-
-:core:domain     :core:data         # 9 core modules
-:core:model      :core:contract
-:core:ui         :core:navigation
-:core:localization
-:core:config     :core:testing
-
-:server                             # Ktor backend serving the feed
-build-logic/convention              # Gradle convention plugins, included build
-```
-
-```mermaid
-graph TD
-    App[":composeApp, 4 platform targets"] --> Features["6 :feature modules"]
-    Features --> Domain[":core:domain"]
-    Features --> UI[":core:ui, navigation, localization"]
-    Domain --> Data[":core:data, offline-first cache"]
-    Domain --> Contract[":core:contract, :core:model"]
-    Data --> Server[":server, Ktor backend"]
-```
-
-[Browse the News Shorts source](https://github.com/mahmoudibrahimabdulfattah/NewsShortsCMP)
-
-</details>
-
 ## Shipped apps
 
 I build these apps with Compose Multiplatform, design for Arabic first and ship each with a full English version.
@@ -207,9 +156,3 @@ I build these apps with Compose Multiplatform, design for Arabic first and ship 
     </td>
   </tr>
 </table>
-
-## More public code
-
-**[Interactive CV](https://github.com/mahmoudibrahimabdulfattah/Mahmoud-Ibrahim-CV)**
-
-I rebuilt my portfolio in Compose Multiplatform for 4 targets, with platform-specific navigation and Arabic right-to-left layouts. [Source](https://github.com/mahmoudibrahimabdulfattah/Mahmoud-Ibrahim-CV)
