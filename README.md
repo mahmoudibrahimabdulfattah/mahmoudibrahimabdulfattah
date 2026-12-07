@@ -37,7 +37,7 @@ I'm a mobile engineer who ships native Android apps in Kotlin and native iOS app
 - Collaborated with product, design, and backend teams on scalable food and activity tracking.
 - Worked within Clean Architecture and MVI/MVVM, adding unit and UI tests that brought the crash rate down.
 
-<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-344054?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Compose" src="https://img.shields.io/badge/Compose-344054?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white"> <img alt="Multi-module" src="https://img.shields.io/badge/Multi--module-344054?style=flat-square">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Compose" src="https://img.shields.io/badge/Compose-4285F4?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white"> <img alt="Multi-module" src="https://img.shields.io/badge/Multi--module-7F56D9?style=flat-square">
 
 </details>
 
@@ -48,7 +48,7 @@ I'm a mobile engineer who ships native Android apps in Kotlin and native iOS app
 - Led performance optimizations and third-party SDK integrations across multiple Android apps.
 - Applied multi-module Clean Architecture with Kotlin Flow, reducing bug recurrence by 25%.
 
-<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-344054?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Compose" src="https://img.shields.io/badge/Compose-344054?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white"> <img alt="Labiba SDK" src="https://img.shields.io/badge/Labiba%20SDK-344054?style=flat-square">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Compose" src="https://img.shields.io/badge/Compose-4285F4?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white"> <img alt="Labiba SDK" src="https://img.shields.io/badge/Labiba%20SDK-F97316?style=flat-square">
 
 </details>
 
@@ -76,7 +76,7 @@ I'm a mobile engineer who ships native Android apps in Kotlin and native iOS app
 
 On [Smart Mentor](https://play.google.com/store/apps/details?id=com.ispace.mentorship.app), I used Sendbird for chat and the Zoom SDK for video sessions.
 
-<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-344054?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Compose" src="https://img.shields.io/badge/Compose-344054?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white"> <img alt="Hilt" src="https://img.shields.io/badge/Hilt-344054?style=flat-square">
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white"> <img alt="Compose" src="https://img.shields.io/badge/Compose-4285F4?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=white"> <img alt="Hilt" src="https://img.shields.io/badge/Hilt-17B26A?style=flat-square">
 
 Field technicians at Telecom Egypt used Data Cleansing to scan and document network cabinets. Mystery Shopper let staff record branch evaluations offline and sync them later.
 
@@ -97,7 +97,7 @@ Field technicians at Telecom Egypt used Data Cleansing to scan and document netw
   </tr>
   <tr>
     <td><strong>Architecture</strong></td>
-    <td><img alt="Clean Architecture" src="https://img.shields.io/badge/Clean%20Architecture-344054?style=flat-square"> <img alt="MVVM / MVI" src="https://img.shields.io/static/v1?label=&amp;message=MVVM%20%2F%20MVI&amp;color=344054&amp;style=flat-square"> <img alt="Multi-module" src="https://img.shields.io/badge/Multi--module-344054?style=flat-square"> <img alt="Hilt / Dagger" src="https://img.shields.io/static/v1?label=&amp;message=Hilt%20%2F%20Dagger&amp;color=344054&amp;style=flat-square"> <img alt="Koin" src="https://img.shields.io/badge/Koin-344054?style=flat-square"></td>
+    <td><img alt="Clean Architecture" src="https://img.shields.io/badge/Clean%20Architecture-155EEF?style=flat-square"> <img alt="MVVM / MVI" src="https://img.shields.io/static/v1?label=&amp;message=MVVM%20%2F%20MVI&amp;color=344054&amp;style=flat-square"> <img alt="Multi-module" src="https://img.shields.io/badge/Multi--module-7F56D9?style=flat-square"> <img alt="Hilt / Dagger" src="https://img.shields.io/static/v1?label=&amp;message=Hilt%20%2F%20Dagger&amp;color=344054&amp;style=flat-square"> <img alt="Koin" src="https://img.shields.io/badge/Koin-F97316?style=flat-square"></td>
   </tr>
   <tr>
     <td><strong>Data and networking</strong></td>
@@ -122,7 +122,7 @@ Field technicians at Telecom Egypt used Data Cleansing to scan and document netw
 
 The feed opens with cached articles and refreshes in the background. I share the ViewModels across Android, iOS, desktop and web. I cut the measured splash time from roughly 1.2s to 450ms.
 
-<img alt="KMP" src="https://img.shields.io/badge/KMP-344054?style=flat-square"> <img alt="Offline-first" src="https://img.shields.io/badge/Offline--first-344054?style=flat-square"> <img alt="Localization" src="https://img.shields.io/badge/Localization-344054?style=flat-square">
+<img alt="KMP" src="https://img.shields.io/badge/KMP-7F52FF?style=flat-square"> <img alt="Offline-first" src="https://img.shields.io/badge/Offline--first-17B26A?style=flat-square"> <img alt="Localization" src="https://img.shields.io/badge/Localization-155EEF?style=flat-square">
 
 <details>
 <summary>Inside the 17 Gradle modules</summary>
