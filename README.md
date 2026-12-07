@@ -17,51 +17,47 @@ I build these apps with Compose Multiplatform, design for Arabic first and ship 
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <p align="center">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/apps/rifqa-icon-dark.svg">
-          <img src="assets/apps/rifqa-icon-light.svg" width="72" height="72" alt="Rifqa app icon">
-        </picture><br>
-        <strong>Rifqa (رفقة)</strong>
-      </p>
-      <p>Keep a daily Quran and adhkar routine with a small private group.</p>
-      <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Desktop-155EEF?style=flat-square" alt="Desktop"></p>
-      <p>Room keeps offline tasbih taps after the app closes. A per-install sequence number prevents double counting on retry.</p>
+    <td width="88" valign="top" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/apps/rifqa-icon-dark.svg">
+        <img src="assets/apps/rifqa-icon-light.svg" width="64" height="64" alt="Rifqa app icon">
+      </picture>
     </td>
-    <td width="33%" valign="top">
-      <p align="center">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/apps/daftar-icon-dark.svg">
-          <img src="assets/apps/daftar-icon-light.svg" width="72" height="72" alt="Daftar app icon">
-        </picture><br>
-        <strong>Daftar (دفتر)</strong>
-      </p>
-      <p>Track gold, bank balances, cash and zakat in Egyptian pounds.</p>
+    <td valign="top">
+      <p><strong>Rifqa (رفقة)</strong><br>
+      Keep a daily Quran and adhkar routine with a small private group.</p>
       <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Desktop-155EEF?style=flat-square" alt="Desktop"></p>
-      <p>Daftar encrypts entries on device. Base-10 decimals preserve gold weight and the goldsmith's sell price until rounding.</p>
-    </td>
-    <td width="33%" valign="top">
-      <p align="center">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/apps/nashra-icon-dark.svg">
-          <img src="assets/apps/nashra-icon-light.svg" width="72" height="72" alt="Nashra app icon">
-        </picture><br>
-        <strong>Nashra (نشرة)</strong>
-      </p>
-      <p>Plan what to wear and watch for dust on your drive.</p>
-      <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"></p>
-      <p>Rules in <code>core:domain</code> use the forecast and your routine. Tests need neither a weather service nor a clock.</p>
+      <p><sub>Room keeps offline tasbih taps after the app closes. A per-install sequence number prevents double counting on retry.</sub></p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.mk.rifqa"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Rifqa on Google Play"></a></p>
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
-      <p><a href="https://play.google.com/store/apps/details?id=com.mk.rifqa"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Rifqa on Google Play"></a></p>
+    <td width="88" valign="top" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/apps/daftar-icon-dark.svg">
+        <img src="assets/apps/daftar-icon-light.svg" width="64" height="64" alt="Daftar app icon">
+      </picture>
     </td>
-    <td width="33%" valign="top">
+    <td valign="top">
+      <p><strong>Daftar (دفتر)</strong><br>
+      Track gold, bank balances, cash and zakat in Egyptian pounds.</p>
+      <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Desktop-155EEF?style=flat-square" alt="Desktop"></p>
+      <p><sub>Daftar encrypts entries on device. Base-10 decimals preserve gold weight and the goldsmith's sell price until rounding.</sub></p>
       <p><a href="https://play.google.com/store/apps/details?id=com.mk.daftar"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Daftar on Google Play"></a> <a href="https://github.com/mahmoudibrahimabdulfattah/Daftar"><img src="https://img.shields.io/badge/Source-344054?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View Daftar source on GitHub"></a></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="88" valign="top" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/apps/nashra-icon-dark.svg">
+        <img src="assets/apps/nashra-icon-light.svg" width="64" height="64" alt="Nashra app icon">
+      </picture>
+    </td>
+    <td valign="top">
+      <p><strong>Nashra (نشرة)</strong><br>
+      Plan what to wear and watch for dust on your drive.</p>
+      <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"></p>
+      <p><sub>Rules in <code>core:domain</code> use the forecast and your routine. Tests need neither a weather service nor a clock.</sub></p>
       <p><a href="https://play.google.com/store/apps/details?id=com.mk.nashra"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Nashra on Google Play"></a></p>
     </td>
   </tr>
