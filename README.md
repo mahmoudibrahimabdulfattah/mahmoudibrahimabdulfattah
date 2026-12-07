@@ -28,7 +28,6 @@ I build these apps with Compose Multiplatform, design for Arabic first and ship 
       <p>Keep a daily Quran and adhkar routine with a small private group.</p>
       <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Desktop-155EEF?style=flat-square" alt="Desktop"></p>
       <p>Room keeps offline tasbih taps after the app closes. A per-install sequence number prevents double counting on retry.</p>
-      <p><a href="https://play.google.com/store/apps/details?id=com.mk.rifqa"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Rifqa on Google Play"></a></p>
     </td>
     <td width="33%" valign="top">
       <p align="center">
@@ -41,7 +40,6 @@ I build these apps with Compose Multiplatform, design for Arabic first and ship 
       <p>Track gold, bank balances, cash and zakat in Egyptian pounds.</p>
       <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Desktop-155EEF?style=flat-square" alt="Desktop"></p>
       <p>Daftar encrypts entries on device. Base-10 decimals preserve gold weight and the goldsmith's sell price until rounding.</p>
-      <p><a href="https://play.google.com/store/apps/details?id=com.mk.daftar"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Daftar on Google Play"></a> <a href="https://github.com/mahmoudibrahimabdulfattah/Daftar"><img src="https://img.shields.io/badge/Source-344054?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View Daftar source on GitHub"></a></p>
     </td>
     <td width="33%" valign="top">
       <p align="center">
@@ -54,6 +52,16 @@ I build these apps with Compose Multiplatform, design for Arabic first and ship 
       <p>Plan what to wear and watch for dust on your drive.</p>
       <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"></p>
       <p>Rules in <code>core:domain</code> use the forecast and your routine. Tests need neither a weather service nor a clock.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <p><a href="https://play.google.com/store/apps/details?id=com.mk.rifqa"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Rifqa on Google Play"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <p><a href="https://play.google.com/store/apps/details?id=com.mk.daftar"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Daftar on Google Play"></a> <a href="https://github.com/mahmoudibrahimabdulfattah/Daftar"><img src="https://img.shields.io/badge/Source-344054?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View Daftar source on GitHub"></a></p>
+    </td>
+    <td width="33%" valign="top">
       <p><a href="https://play.google.com/store/apps/details?id=com.mk.nashra"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Nashra on Google Play"></a></p>
     </td>
   </tr>
