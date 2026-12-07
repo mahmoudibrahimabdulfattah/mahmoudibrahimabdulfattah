@@ -11,6 +11,54 @@
 
 I'm a mobile engineer who ships native Android apps in Kotlin and native iOS apps in Swift. I've spent 6+ years building mobile apps, including field tools for Telecom Egypt. I also publish my own Kotlin Multiplatform apps on Google Play.
 
+## Shipped apps
+
+I build these apps with Compose Multiplatform, design for Arabic first and ship each with a full English version.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <p align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/apps/rifqa-icon-dark.svg">
+          <img src="assets/apps/rifqa-icon-light.svg" width="72" height="72" alt="Rifqa app icon">
+        </picture><br>
+        <strong>Rifqa (رفقة)</strong>
+      </p>
+      <p>Keep a daily Quran and adhkar routine with a small private group.</p>
+      <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Desktop-155EEF?style=flat-square" alt="Desktop"></p>
+      <p>Room keeps offline tasbih taps after the app closes. A per-install sequence number prevents double counting on retry.</p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.mk.rifqa"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Rifqa on Google Play"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <p align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/apps/daftar-icon-dark.svg">
+          <img src="assets/apps/daftar-icon-light.svg" width="72" height="72" alt="Daftar app icon">
+        </picture><br>
+        <strong>Daftar (دفتر)</strong>
+      </p>
+      <p>Track gold, bank balances, cash and zakat in Egyptian pounds.</p>
+      <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Desktop-155EEF?style=flat-square" alt="Desktop"></p>
+      <p>Daftar encrypts entries on device. Base-10 decimals preserve gold weight and the goldsmith's sell price until rounding.</p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.mk.daftar"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Daftar on Google Play"></a> <a href="https://github.com/mahmoudibrahimabdulfattah/Daftar"><img src="https://img.shields.io/badge/Source-344054?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View Daftar source on GitHub"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <p align="center">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/apps/nashra-icon-dark.svg">
+          <img src="assets/apps/nashra-icon-light.svg" width="72" height="72" alt="Nashra app icon">
+        </picture><br>
+        <strong>Nashra (نشرة)</strong>
+      </p>
+      <p>Plan what to wear and watch for dust on your drive.</p>
+      <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"></p>
+      <p>Rules in <code>core:domain</code> use the forecast and your routine. Tests need neither a weather service nor a clock.</p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.mk.nashra"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Nashra on Google Play"></a></p>
+    </td>
+  </tr>
+</table>
+
 ## Career
 
 <p align="center">
@@ -106,53 +154,5 @@ Field technicians at Telecom Egypt used Data Cleansing to scan and document netw
   <tr>
     <td><strong>Testing and delivery</strong></td>
     <td><img alt="JUnit" src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&amp;logo=junit5&amp;logoColor=white"> <img alt="Espresso" src="https://img.shields.io/badge/Espresso-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white"> <img alt="Crashlytics" src="https://img.shields.io/badge/Crashlytics-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=black"></td>
-  </tr>
-</table>
-
-## Shipped apps
-
-I build these apps with Compose Multiplatform, design for Arabic first and ship each with a full English version.
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <p align="center">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/apps/rifqa-icon-dark.svg">
-          <img src="assets/apps/rifqa-icon-light.svg" width="72" height="72" alt="Rifqa app icon">
-        </picture><br>
-        <strong>Rifqa (رفقة)</strong>
-      </p>
-      <p>Keep a daily Quran and adhkar routine with a small private group.</p>
-      <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Desktop-155EEF?style=flat-square" alt="Desktop"></p>
-      <p>Room keeps offline tasbih taps after the app closes. A per-install sequence number prevents double counting on retry.</p>
-      <p><a href="https://play.google.com/store/apps/details?id=com.mk.rifqa"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Rifqa on Google Play"></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <p align="center">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/apps/daftar-icon-dark.svg">
-          <img src="assets/apps/daftar-icon-light.svg" width="72" height="72" alt="Daftar app icon">
-        </picture><br>
-        <strong>Daftar (دفتر)</strong>
-      </p>
-      <p>Track gold, bank balances, cash and zakat in Egyptian pounds.</p>
-      <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"> <img src="https://img.shields.io/badge/Desktop-155EEF?style=flat-square" alt="Desktop"></p>
-      <p>Daftar encrypts entries on device. Base-10 decimals preserve gold weight and the goldsmith's sell price until rounding.</p>
-      <p><a href="https://play.google.com/store/apps/details?id=com.mk.daftar"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Daftar on Google Play"></a> <a href="https://github.com/mahmoudibrahimabdulfattah/Daftar"><img src="https://img.shields.io/badge/Source-344054?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View Daftar source on GitHub"></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <p align="center">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/apps/nashra-icon-dark.svg">
-          <img src="assets/apps/nashra-icon-light.svg" width="72" height="72" alt="Nashra app icon">
-        </picture><br>
-        <strong>Nashra (نشرة)</strong>
-      </p>
-      <p>Plan what to wear and watch for dust on your drive.</p>
-      <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&amp;logo=android&amp;logoColor=black" alt="Android"> <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="iOS"></p>
-      <p>Rules in <code>core:domain</code> use the forecast and your routine. Tests need neither a weather service nor a clock.</p>
-      <p><a href="https://play.google.com/store/apps/details?id=com.mk.nashra"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat-square&amp;logo=googleplay&amp;logoColor=white" alt="Get Nashra on Google Play"></a></p>
-    </td>
   </tr>
 </table>
